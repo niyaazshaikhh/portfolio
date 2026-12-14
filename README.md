@@ -1,11 +1,11 @@
 # Niyazalam Shaikh — Portfolio
 
-Static personal portfolio and research articles site built with plain HTML, CSS, and JavaScript, configured for deployment on Vercel.
+Static personal portfolio and blog site built with plain HTML, CSS, and JavaScript, configured for deployment on Vercel.
 
 ## Overview
 
 - **Portfolio (`/`)**: Hero introduction, About, Selected Work (`ScanMyBill` & `DeskMate`), Toolkit, Journey, Contact (with email copy and phone), and an inline résumé PDF modal.
-- **Articles (`/articles/`)**: Research hub with dedicated guides on ebook and video/OTT rights-holder monitoring.
+- **Blog (`/blog/`)**: Blog hub with monitoring posts on ebook and video/OTT rights-holder landscapes.
 - **UI & Motion**: Dark/light theme toggle (`localStorage` persistence), sticky glass header with scroll progress and active-section tracking, mobile navigation drawer, section-scoped scroll reveals, and `prefers-reduced-motion` support.
 
 ## Structure
@@ -14,19 +14,19 @@ Static personal portfolio and research articles site built with plain HTML, CSS,
 .
 ├── index.html                                    # Main portfolio page
 ├── README.md
-├── vercel.json                                   # 301 redirects from legacy /blogs, /briefs, /read, /stream routes
-├── articles/
-│   ├── index.html                                # Articles hub (/articles/)
+├── vercel.json                                   # 301 redirects from legacy /articles, /blogs, /briefs, /read, /stream routes
+├── blog/
+│   ├── index.html                                # Blog hub (/blog/)
 │   ├── ebook-piracy-landscape/
-│   │   └── index.html                            # Ebook piracy landscape article
+│   │   └── index.html                            # Ebook piracy landscape post
 │   └── video-ott-piracy-landscape/
-│       └── index.html                            # Video and OTT piracy landscape article
+│       └── index.html                            # Video and OTT piracy landscape post
 └── assets/
     ├── css/
     │   ├── main.css                              # Shared layout, theme, responsive rules, and animations
-    │   ├── articles.css                          # Articles hub layout
-    │   ├── article.css                           # Shared article styles
-    │   └── video-ott.css                         # Video and OTT article styles
+    │   ├── blog.css                              # Blog hub layout
+    │   ├── post.css                              # Shared blog post styles
+    │   └── video-ott.css                         # Video and OTT post styles
     ├── js/
     │   └── app.js                                # Theme toggle, navigation, scroll UI, modal, and animations
     ├── documents/
@@ -44,7 +44,7 @@ Static personal portfolio and research articles site built with plain HTML, CSS,
 
 ## Local Preview
 
-Because the pages reference root-relative paths (`/assets/...`, `/articles/`), serve the repository root over HTTP rather than opening `index.html` directly via `file://`:
+Because the pages reference root-relative paths (`/assets/...`, `/blog/`), serve the repository root over HTTP rather than opening `index.html` directly via `file://`:
 
 ```bash
 # Using Python
