@@ -339,8 +339,7 @@ if (finePointerQuery.matches && !reduceMotionQuery.matches) {
     });
   }
 
-  const featuredProject = document.querySelector('.featured-project');
-  if (featuredProject) {
+  document.querySelectorAll('.featured-project').forEach((featuredProject) => {
     let spotRaf = 0;
     let nextX = 50;
     let nextY = 50;
@@ -356,7 +355,7 @@ if (finePointerQuery.matches && !reduceMotionQuery.matches) {
         });
       }
     });
-  }
+  });
 }
 
 /* One-click email copy */

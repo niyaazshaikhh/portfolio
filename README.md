@@ -4,7 +4,7 @@ Static personal portfolio and research articles site built with plain HTML, CSS,
 
 ## Overview
 
-- **Portfolio (`/`)**: Hero introduction, About, Selected Work (`ScanMyBill`), Toolkit, Journey, Contact (with one-click email copy), and an inline résumé PDF modal.
+- **Portfolio (`/`)**: Hero introduction, About, Selected Work (`ScanMyBill` & `DeskMate`), Toolkit, Journey, Contact (with email copy and phone), and an inline résumé PDF modal.
 - **Articles (`/articles/`)**: Research hub with dedicated guides on ebook and video/OTT rights-holder monitoring.
 - **UI & Motion**: Dark/light theme toggle (`localStorage` persistence), sticky glass header with scroll progress and active-section tracking, mobile navigation drawer, section-scoped scroll reveals, and `prefers-reduced-motion` support.
 

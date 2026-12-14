@@ -694,7 +694,12 @@ h2 em { color: var(--lime); font-style: normal; }
 }
 .about-photo figcaption span { color: var(--muted); }
 
-/* Work / Featured Project */
+/* Work / Featured Projects */
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
 .featured-project {
   background: linear-gradient(155deg, rgba(255, 255, 255, .025), rgba(255, 255, 255, .005));
   border: 1px solid var(--line);
@@ -854,6 +859,7 @@ h2 em { color: var(--lime); font-style: normal; }
   gap: 44px 36px;
   grid-template-columns: repeat(2, 1fr);
 }
+.skill-group-wide { grid-column: 1 / -1; }
 .skill-group {
   border-top: 1px solid rgba(7, 19, 27, .22);
   padding-top: 14px;
@@ -886,18 +892,21 @@ h2 em { color: var(--lime); font-style: normal; }
 }
 
 /* Staggered children when group becomes visible */
-.skill-groups.reveal .skill-group {
+.skill-groups.reveal .skill-group-wide { grid-column: 1 / -1; }
+.skill-group {
   opacity: 0;
   transform: translateY(16px);
   transition: opacity .55s var(--ease-out-expo), transform .55s var(--ease-out-expo), border-color .25s ease;
 }
-.skill-groups.reveal.visible .skill-group {
+.skill-groups.reveal.visible .skill-group-wide { grid-column: 1 / -1; }
+.skill-group {
   opacity: 1;
   transform: translateY(0);
 }
 .skill-groups.reveal.visible .skill-group:nth-child(2) { transition-delay: 75ms; }
 .skill-groups.reveal.visible .skill-group:nth-child(3) { transition-delay: 150ms; }
 .skill-groups.reveal.visible .skill-group:nth-child(4) { transition-delay: 225ms; }
+.skill-groups.reveal.visible .skill-group:nth-child(5) { transition-delay: 300ms; }
 
 /* Journey Section */
 .journey-list { border-top: 1px solid var(--line); }
@@ -940,6 +949,7 @@ h2 em { color: var(--lime); font-style: normal; }
 }
 .journey-list.reveal.visible article:nth-child(2) { transition-delay: 90ms; }
 .journey-list.reveal.visible article:nth-child(3) { transition-delay: 180ms; }
+.journey-list.reveal.visible article:nth-child(4) { transition-delay: 270ms; }
 
 .journey-year {
   color: var(--lime);
@@ -1054,6 +1064,22 @@ h2 em { color: var(--lime); font-style: normal; }
   opacity: 1;
   transform: translateY(0);
 }
+.contact-meta {
+  align-items: center;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  font-family: var(--mono);
+  font-size: 11px;
+  gap: 10px 24px;
+  letter-spacing: .05em;
+  margin-top: 24px;
+}
+.contact-phone {
+  color: var(--paper);
+  transition: color .2s ease;
+}
+.contact-phone:hover { color: var(--lime); }
 
 .contact-footer {
   border-top: 1px solid var(--line);
